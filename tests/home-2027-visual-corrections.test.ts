@@ -52,10 +52,10 @@ describe("visual corrections", () => {
     const ds = html.slice(at, html.indexOf("</section>", at));
     expect(ds).not.toContain('class="grade');
     // Compliance audit, 22 Nov 2026: text-led. No 2026 photograph from the separate summit venue
-    // stands beside NJS Beach Resort; the resort's own site is linked and photographs follow from NJS.
+    // stands beside NJS Royale Beach Resort; the resort's own site is linked and photographs follow from NJS.
     expect(ds).not.toMatch(/<img\b/);
     expect(ds).toContain('href="https://www.njsbeachresort.com"');
-    expect(ds).toContain("Photographs of NJS Beach Resort are added here once NJS supplies approved images.");
+    expect(ds).toContain("Photographs of NJS Royale Beach Resort are added here once NJS supplies approved images.");
   });
 
   it("P1: Jost italic is not preloaded, and every italic Jost rule names its real italic face", () => {

@@ -206,7 +206,7 @@ const DEPENDS: [RegExp, string][] = [
 /** Suggested wording, where the current text overstates, misspells or relies on something unconfirmed. */
 const PROPOSALS: Record<string, { text: string; why: string }> = {
   "home.destination.body": {
-    text: "NJS Beach Resort, on the Atlantic coast of Lagos, is the official home of HEBS Lagos 2027: all three days of the summit in one resort setting.",
+    text: "NJS Royale Beach Resort, on the Atlantic coast of Lagos, is the official home of HEBS Lagos 2027: all three days of the summit in one resort setting.",
     why: "The ocean-facing pool terrace is shown only in NJS concept visuals, not the completed property. Describe it once NJS confirms it is complete and part of the HEBS programme.",
   },
   "home.experiences.items.4.text": {
@@ -562,7 +562,7 @@ export function evidenceOf(i: SignoffItem): string {
     return a ? `Checked against the photograph or film itself: ${a.id} (${a.collection === "house-of-snapp" ? "House of Snapp" : a.collection === "vmm-summit" ? "VMM" : a.collection}, ${a.edition ?? "HEBS brand"}).`
       : "An accessible label: says what the control or region does.";
   }
-  if (/NJS Beach Resort/.test(t)) return "Venue name: decision D9 (VENUE.name, lib/editions/2027.ts); dates: owner directive (CAMPAIGN.datesDisplay).";
+  if (/NJS Royale Beach Resort/.test(t)) return "Venue name: decision V-1, 29 Nov 2026, superseding D9 (VENUE.name, lib/editions/2027.ts); dates: owner directive (CAMPAIGN.datesDisplay).";
   if (/^home\.(hero\.when|final\.when|numbers\.items\.0\.text|days\.items\.\d\.date)$/.test(i.id) || /July 23|2027$/.test(t) && i.kind !== "Label or heading") {
     return "Dates and days: owner directive sections 2 and 4C (CAMPAIGN, EDITION_DAYS in lib/editions/2027.ts).";
   }

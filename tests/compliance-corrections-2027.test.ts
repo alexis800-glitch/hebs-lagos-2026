@@ -16,11 +16,11 @@ const home = renderToStaticMarkup(createElement(PreferredHomepage));
 const section = (cls: string) => { const at = home.search(new RegExp(`<section class="${cls}"`)); return home.slice(at, home.indexOf("</section>", at)); };
 
 describe("venue imagery (directive 4A, 4D, 4E; correction 1)", () => {
-  it("shows no 2026 summit photograph in the NJS Beach Resort destination section", () => {
+  it("shows no 2026 summit photograph in the NJS Royale Beach Resort destination section", () => {
     const ds = section("dsb");
     expect(ds).not.toMatch(/<img\b/);
     expect(ds).not.toMatch(/Events Center|PHOTOGRAPHED/);
-    expect(ds).toContain("NJS Beach Resort");
+    expect(ds).toContain("NJS Royale Beach Resort");
     expect(ds).toContain('href="https://www.njsbeachresort.com"');
   });
 

@@ -88,9 +88,9 @@ export function announcementStatus(i: AnnouncementItem, deferred: readonly Annou
 export const ANNOUNCEMENT_ITEMS: AnnouncementItem[] = [
   { id: "identity", requirement: "Official 2027 campaign identity", where: "Hero", state: "built", dependency: "" },
   { id: "dates", requirement: "July 23–25, 2027 dates", where: "Hero, three-day overview, final CTA", state: "built", dependency: "" },
-  { id: "venue", requirement: "NJS Beach Resort venue", where: "Hero, destination", state: "built", dependency: "" },
+  { id: "venue", requirement: "NJS Royale Beach Resort venue", where: "Hero, destination", state: "built", dependency: "" },
   { id: "overview", requirement: "Three-day event overview", where: "Three-day overview", state: "built", dependency: "" },
-  { id: "imagery", requirement: "Luxury promotional imagery", where: "Hero, destination", state: "built-pending-content", dependency: "photographs of the NJS Beach Resort itself (the approved photographs show the 2026 summit)" },
+  { id: "imagery", requirement: "Luxury promotional imagery", where: "Hero, destination", state: "built-pending-content", dependency: "photographs of the NJS Royale Beach Resort itself (the approved photographs show the 2026 summit)" },
   { id: "priority-form", requirement: "Working priority registration form", where: "Priority list", state: "gated", dependency: "Storage and administration (D1), privacy terms (D13)" },
   { id: "qr", requirement: "QR code for immediate access", where: "QR block", state: "gated", dependency: "Publication date (the address, hebslagos.com/2027, is decided: D7)" },
   { id: "partner-inquiry", requirement: "Sponsor/exhibitor inquiry option", where: "Partners", state: "gated", dependency: "Inquiry storage (D1), public contacts (D10)" },
@@ -124,12 +124,12 @@ export const COPY = {
   destination: {
     headline: directive(D.destination),
     body: draft(
-      "For the first time, the entire HEBS experience takes place at NJS Beach Resort, on the Atlantic coast of Lagos: education, competitions, exhibitions, networking and celebrations in one destination.",
+      "For the first time, the entire HEBS experience takes place at NJS Royale Beach Resort, on the Atlantic coast of Lagos: education, competitions, exhibitions, networking and celebrations in one destination.",
     ),
     restriction: "Rooms, packages, availability and amenities are published only once approved.",
     /** The directive's own list of what the destination section introduces (4E). */
     topics: ["The Atlantic coastline", "Resort atmosphere", "Hospitality", "Dining", "Planned event experiences"],
-    topicsNote: draft("Details of each are published as NJS Beach Resort confirms them."),
+    topicsNote: draft("Details of each are published as NJS Royale Beach Resort confirms them."),
   },
   competitions: {
     headline: directive(D.competitions),

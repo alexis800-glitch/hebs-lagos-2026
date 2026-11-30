@@ -65,7 +65,7 @@ export function ExperiencePage(props: PageProps) {
   const opts = optsOf(props);
   const notes = {
     hero: [COPY_DRAFT],
-    experiences: ["Experience images reserved: five for approved HEBS Lagos event photographs, the destination one for an approved NJS Beach Resort photograph."],
+    experiences: ["Experience images reserved: five for approved HEBS Lagos event photographs, the destination one for an approved NJS Royale Beach Resort photograph."],
     days: ["No 2027 session times are approved; the horizon is one abstract panorama and implies no time of day."],
   };
   return (
@@ -591,7 +591,7 @@ export function TravelPage(props: PageProps) {
   const t = PAGES.travel;
   const notes = [
     COPY_DRAFT,
-    "Venue name NJS Beach Resort (D9). Address, map point and any resort facility name withheld until NJS confirms them in writing (lib/content/venue-2027.ts). Facilities split into in use / in development (owner, 21 Nov 2026); a dated development-update photo appears only once NJS approves one.",
+    "Venue name NJS Royale Beach Resort (D9). Address, map point and any resort facility name withheld until NJS confirms them in writing (lib/content/venue-2027.ts). Facilities split into in use / in development (owner, 21 Nov 2026); a dated development-update photo appears only once NJS approves one.",
     `No room, package or availability is offered until approved. Photographs needed from the owner: ${TRAVEL_IMAGES_NEEDED.join("; ")}.`,
     "Visitor support contacts pending (D10).",
     "New wording for approval: the heading \"Your HEBS Lagos Experience\" and the line \"Beauty, creativity and connection on the Atlantic coast of Lagos.\"",

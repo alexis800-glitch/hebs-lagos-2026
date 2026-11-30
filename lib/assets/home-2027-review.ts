@@ -361,7 +361,7 @@ function record([id, kind, file, alt, badge, kindOf, detail]: Spec): ReviewAsset
         ...base,
         eventYear: 2026,
         edition: "HEBS Lagos 2026",
-        location: "NJS Royale Events Center, Richland Garden Estate, Lekki-Epe Expressway, Lagos (2026 summit days; not NJS Beach Resort)",
+        location: "NJS Royale Events Center, Richland Garden Estate, Lekki-Epe Expressway, Lagos (2026 summit days; not NJS Royale Beach Resort)",
         origin: "hebs-lagos-event",
         provenance: "hebs-event-photo",
         rights: { holder: "HEBS (2026 event footage; filming crew to be credited)", permission: "not-recorded", peopleConsent: "unknown" },
@@ -369,7 +369,7 @@ function record([id, kind, file, alt, badge, kindOf, detail]: Spec): ReviewAsset
         source: RECAP_2026 + note,
         ownerApproval: FOOTAGE_2026_APPROVAL,
         followUp: "Attribution (the filming crew) and the licence paperwork are to be filed for the records.",
-        restriction: "Approved by the event owner for the 2027 website and promotion. It shows the 2026 summit venue in Lekki and must never be presented as NJS Beach Resort.",
+        restriction: "Approved by the event owner for the 2027 website and promotion. It shows the 2026 summit venue in Lekki and must never be presented as NJS Royale Beach Resort.",
       };
     case "preparty":
       return {

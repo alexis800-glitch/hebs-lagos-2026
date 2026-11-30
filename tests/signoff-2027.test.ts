@@ -9,7 +9,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { blockStatus, contentRegister } from "../lib/content/2027";
 import { HOME, homeCopyBlocks, homeCopyStatus } from "../lib/content/home-2027";
 import { LAYOUT_COPY, layoutStatuses } from "../lib/content/layout-copy-2027";
-import { SIGNOFF_DECISIONS, wordingApproved, type SignoffDecision } from "../lib/content/signoff-decisions-2027";
+import { SIGNOFF_DECISIONS, latestDecision, wordingApproved, type SignoffDecision } from "../lib/content/signoff-decisions-2027";
 
 /** The decisions as they stood before the launch wording approval of 21 Nov 2026: the review workflow is tested against these. */
 const PRE_LAUNCH = SIGNOFF_DECISIONS.filter((d) => !d.item.startsWith("launch:") && !d.item.startsWith("correction:"));
@@ -93,6 +93,14 @@ describe("decisions", () => {
     expect(SIGNOFF_DECISIONS.length).toBeGreaterThan(0);
     for (const d of SIGNOFF_DECISIONS) {
       expect(d.by).not.toMatch(/Shuler/);
+      // The owner's venue-name decision V-1 (29 Nov 2026), the one correction recorded on the owner's own authority.
+      if (d.item === "correction:venue-name-2026-11-29") {
+        expect(d.by).toBe("Lex (owner), decision V-1");
+        expect(d.on).toBe("2026-11-29");
+        expect(d.reference).toMatch(/2027-launch-record\.md/);
+        expect(Object.values(d.texts ?? {}).every((t) => t.includes("NJS Royale Beach Resort"))).toBe(true);
+        continue;
+      }
       if (d.item.startsWith("correction:")) {
         expect(d.by).toMatch(/^HEBS management/);
         expect(["2026-11-22", "2026-11-23"]).toContain(d.on);
@@ -124,6 +132,15 @@ describe("decisions", () => {
         // A line retired from the site since (the destination caption, 22 Nov 2026) has nothing left to check.
         if (!i) continue;
         expect(i?.category, key).toBe("A");
+        // A line a later recorded correction replaced (the venue name, decision V-1) answers to that correction,
+        // approved word for word under the full record.
+        const latest = latestDecision(key);
+        if (latest !== d) {
+          expect(latest?.item, key).toMatch(/^correction:/);
+          expect(i?.text, key).toBe(latest?.texts?.[key]);
+          expect(signoffItems().find((x) => x.id === key)?.status, key).toBe("approved");
+          continue;
+        }
         expect(i?.text, key).toBe(text);
         expect(i?.status, key).toBe("approved");
       }

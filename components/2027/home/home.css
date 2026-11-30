@@ -661,7 +661,7 @@ body:has(.hp-wrap) [data-preview-banner]{display:none}
 .hp .bar i.run,.hp .chap .bar i.run{animation:hpbar var(--dur,4s) linear forwards}
 .hp .bar i.done,.hp .chap .bar i.done{width:100%}
 
-/* Text-led destination (compliance audit, 22 Nov 2026): no 2026 photograph stands for NJS Beach Resort. */
+/* Text-led destination (compliance audit, 22 Nov 2026): no 2026 photograph stands for NJS Royale Beach Resort. */
 .hp .dsb .dtp{margin-top:56px;border-top:1px solid rgba(217,193,146,.28);padding-top:40px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px 80px;align-items:end}
 .hp .dsb .dtp .k{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#D9C192}
 .hp .dsb .dtp .big{font-family:var(--display);font-size:clamp(72px,9vw,150px);line-height:.9;margin-top:14px;color:var(--ivory)}
