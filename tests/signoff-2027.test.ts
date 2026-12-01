@@ -101,6 +101,14 @@ describe("decisions", () => {
         expect(Object.values(d.texts ?? {}).every((t) => t.includes("NJS Royale Beach Resort"))).toBe(true);
         continue;
       }
+      // The owner's booking-portal decision (W-1 PR-2, option (b), 1 Dec 2026), recorded on the owner's own authority.
+      if (d.item === "correction:booking-portal-2026-12-01") {
+        expect(d.by).toBe("Lex (owner), W-1 PR-2 option (b)");
+        expect(d.on).toBe("2026-12-01");
+        expect(d.reference).toMatch(/2027-launch-record\.md/);
+        expect(Object.keys(d.texts ?? {})).toHaveLength(17);
+        continue;
+      }
       if (d.item.startsWith("correction:")) {
         expect(d.by).toMatch(/^HEBS management/);
         expect(["2026-11-22", "2026-11-23"]).toContain(d.on);
@@ -222,13 +230,13 @@ describe("launch readiness", () => {
     expect(FIRST_LAUNCH).toEqual(["home", "tickets"]);
   });
 
-  it("Tickets never implies sales are open before prices and payment are approved", () => {
-    expect(TICKET_SALES.prices && TICKET_SALES.payment).toBe(false);
-    const approvedRoute = { tickets: { status: "approved", value: "https://hebseventportal.com/tickets", source: "test" } } as never;
-    expect(portalLink("tickets", "production", approvedRoute, ["hebseventportal.com"])).toBeNull();
+  it("Tickets says sales are open only with prices and payment approved (W-1 PR-2, Lex (owner), 1 Dec 2026)", () => {
+    expect(TICKET_SALES).toMatchObject({ prices: true, payment: true });
+    // The older portal route stays closed: the 2026 live portal is never a 2027 ticket link.
+    expect(portalLink("tickets", "production")).toBeNull();
     const html = renderToStaticMarkup(createElement(TicketsPage, { environment: "preview", notes: "inline" }));
     expect(html).not.toMatch(/Buy tickets|Book now|Checkout|Add to cart|Pay now/i);
-    expect(html).toMatch(/not on sale/);
+    expect(html).toMatch(/payment is by bank transfer in naira/);
   });
 });
 

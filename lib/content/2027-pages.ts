@@ -103,10 +103,10 @@ export const PAGES = {
   },
   tickets: {
     title: draft("Tickets & registration"),
-    intro: draft("Tickets for HEBS Lagos 2027 are not on sale yet. Ticket categories and prices are below; registration opens once payment is ready."),
+    intro: draft("Tickets for HEBS Lagos 2027 are on sale through the official HEBS Lagos booking portal. Prices are below; payment is by bank transfer in naira."),
     status: draft("Ticket sales are not open. No payment is taken through this website until ticket sales are officially opened."),
     categories: draft("Ticket categories and prices are published here once approved."),
-    pricesNote: draft("Prices are in naira. Tickets are sold only through the official HEBS Lagos booking portal, once sales open."),
+    pricesNote: draft("Prices are in naira. Tickets are sold only through the official HEBS Lagos booking portal."),
     /** Directive section 6, what ticketing will support once released. */
     willSupport: ["Different ticket categories", "Payment by bank transfer in naira", "Automatic confirmation emails", "A unique ticket reference and QR code", "Secure handling of attendee details"],
     willSupportNote: draft("When tickets are released, registration will include:"),

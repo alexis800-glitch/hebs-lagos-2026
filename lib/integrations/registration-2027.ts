@@ -43,8 +43,9 @@ export const PORTAL_2027: Record<PortalDestination, Gated<string>> = {
   "education-registration": PENDING_ROUTE("education registration"),
   contact: PENDING_ROUTE("contact message"),
   // Ticket categories and prices: approved (management decision, 23 Nov 2026; lib/content/tickets-2027.ts).
-  // Sales stay closed: the payment method is not decided and ticket sales are not authorised.
-  tickets: { status: "awaiting-confirmation", note: "Ticket sales not authorised: the payment method is not decided. Categories and prices are approved (23 Nov 2026)." },
+  // Not used for 2027 tickets: the "Book Tickets" link comes from the production booking portal
+  // (lib/integrations/booking-2027.ts, W-1 PR-2, 1 Dec 2026). This older route stays closed.
+  tickets: { status: "awaiting-confirmation", note: "Not used: 2027 ticket links come from the production booking portal (booking-2027.ts). Categories and prices are approved (23 Nov 2026); payment is NGN bank transfer (1 Dec 2026)." },
 };
 
 /**
@@ -62,8 +63,10 @@ export const PORTAL_HOSTS: readonly string[] = [];
 export const TICKET_SALES: { prices: boolean; payment: boolean; note: string } = {
   // HEBS management, confirmed 23 Nov 2026: the 2026 portal catalogue and prices (lib/content/tickets-2027.ts).
   prices: true,
-  payment: false,
-  note: "Prices approved (the 2026 portal catalogue, confirmed 23 Nov 2026). Payment method not yet approved or operational: no ticket is sold.",
+  // Lex (owner), W-1 PR-2 option (b), 1 Dec 2026: the approved initial payment method is NGN bank transfer, on the
+  // 2027 booking portal. Published only with the guest portal opening (launch step L-10).
+  payment: true,
+  note: "Prices approved (the 2026 portal catalogue, confirmed 23 Nov 2026). Payment approved: NGN bank transfer on the 2027 booking portal (Lex (owner), W-1 PR-2, 1 Dec 2026).",
 };
 
 /** The live portal address for a destination, or null ("Opens soon"). */

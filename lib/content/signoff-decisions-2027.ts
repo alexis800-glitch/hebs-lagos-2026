@@ -19,6 +19,7 @@ import CORRECTION_WORDING from "./signoff-corrections-2027.json";
 import CONTACT_WORDING from "./signoff-contact-2027.json";
 import TICKETS_WORDING from "./signoff-tickets-2027.json";
 import VENUE_WORDING from "./signoff-venue-2027.json";
+import BOOKING_WORDING from "./signoff-booking-2027.json";
 
 export type SignoffDecisionKind = "approved" | "revision-required" | "pending-decision";
 
@@ -254,6 +255,14 @@ export const SIGNOFF_DECISIONS: readonly SignoffDecision[] = [
     on: "2026-11-29",
     reference: "Owner decision V-1 of 29 Nov 2026 (supersedes D9): official venue name NJS Royale Beach Resort; implemented under the W-1 website venue-alignment package (docs/launch/2027-launch-record.md)",
     texts: VENUE_WORDING.texts,
+  },
+  {
+    item: "correction:booking-portal-2026-12-01",
+    decision: "approved",
+    by: "Lex (owner), W-1 PR-2 option (b)",
+    on: "2026-12-01",
+    reference: "Owner decision of 1 Dec 2026 (W-1 PR-2, option (b)): production booking portal book.hebslagos.com, \"Book Tickets\", \"Register for this competition\" on each competition, payment NGN bank transfer; published with the guest portal opening, launch step L-10 (docs/launch/2027-launch-record.md)",
+    texts: BOOKING_WORDING.texts,
   },
 ];
 

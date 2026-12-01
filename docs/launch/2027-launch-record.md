@@ -92,3 +92,19 @@ Lex (owner), decision V-1 of 29 Nov 2026: the official venue name for HEBS Lagos
 - **Earlier records:** "NJS Beach Resort" in older entries of this record and in other design notes is the name as it stood at the time.
 
 Not deployed. Production changes need separate authorisation (W1-B).
+
+## Booking portal and "Book Tickets", W-1 PR-2 option (b), 1 Dec 2026 (branch website/2027-book-tickets-v1)
+
+Lex (owner), 1 Dec 2026 (W-1 PR-2, option (b)): the 2027 website links to the production booking portal **https://book.hebslagos.com**. This branch is published only with the guest portal opening, launch step L-10, so the website never offers booking while the portal is closed. It depends on PR #21 (venue name).
+- **Portal:** `PRODUCTION_PORTAL` approved with value `https://book.hebslagos.com`, source "Lex (owner), W-1 PR-2 option (b), 1 Dec 2026"; `PRODUCTION_PORTAL_HOSTS` = `book.hebslagos.com` (`lib/integrations/booking-2027.ts`).
+  - Links: `/2027/tickets`, `/2027/booking` and `/2027/compete?category=<contract code>` for each competition.
+  - No test dataset, sandbox or preview token is ever added.
+- **Payment:** `TICKET_SALES.payment` = true. The approved initial payment method is NGN bank transfer on the booking portal (`lib/integrations/registration-2027.ts`).
+- **Wording:** recorded as decision `correction:booking-portal-2026-12-01` (`lib/content/signoff-booking-2027.json`, 17 lines):
+  - "Book Tickets" (main ticketing call to action) and "Find my booking" (the existing link beside it);
+  - "Register for this competition" on each of the 13 competition rows;
+  - the Tickets introduction and prices note, corrected because sales are open and the payment method is approved.
+- **Unchanged:** prices, the 13 competitions and their codes, every HEBS 2026 page, and the older `PORTAL_2027.tickets` route (closed).
+- **Accepted:** the shorter /2027/experience page description from PR #21 (Lex, 1 Dec 2026).
+
+Not merged or deployed. Merge only in launch step L-10, after the guest portal is open.

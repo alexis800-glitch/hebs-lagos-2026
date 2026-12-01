@@ -67,13 +67,13 @@ describe("which links carry it", () => {
     for (const a of [...marked(tickets), ...marked(comps)]) expect(a).toContain(ORIGIN);
   });
 
-  it("without staging (production included) no link is marked and booking stays closed", async () => {
+  it("without staging, development marks no link; production links to the approved book.hebslagos.com (W-1 PR-2)", async () => {
     delete process.env.HEBS_STAGING_PORTAL_ORIGIN;
     const { TicketsPage, CompetitionsPage } = await import("../components/2027/editorial/inner");
     for (const P of [TicketsPage, CompetitionsPage]) {
       expect(renderToStaticMarkup(createElement(P, { environment: "preview", notes: "inline" }))).not.toContain("data-portal");
     }
     process.env.VERCEL_ENV = "production";
-    expect(bookingLink("tickets")).toBeNull();
+    expect(bookingLink("tickets")).toBe("https://book.hebslagos.com/2027/tickets");
   });
 });

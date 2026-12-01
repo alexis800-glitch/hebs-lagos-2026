@@ -43,7 +43,9 @@ describe("launch candidate: homepage and Tickets", () => {
   it("links only to published pages, the 2026 privacy notice and in-page anchors", async () => {
     for (const [name, html] of Object.entries(await pages())) {
       const hrefs = Array.from(html.matchAll(/<a\b[^>]*?href="([^"]*)"/g)).map((m) => m[1]);
-      const external = new Set(["https://www.njsbeachresort.com", ...SOCIAL_2027.map((s) => s.url), "mailto:enquiries@hebslagos.com", "mailto:sponsors@hebslagos.com"]);
+      const external = new Set(["https://www.njsbeachresort.com", ...SOCIAL_2027.map((s) => s.url), "mailto:enquiries@hebslagos.com", "mailto:sponsors@hebslagos.com",
+        // The production booking portal (W-1 PR-2, option (b), Lex (owner), 1 Dec 2026).
+        "https://book.hebslagos.com/2027/tickets", "https://book.hebslagos.com/2027/booking"]);
       for (const h of hrefs) if (!external.has(h)) expect(h, `${name}: ${h}`).toMatch(/^(\/2027(#[\w-]+)?|\/2027\/tickets(#[\w-]+)?|\/privacy|#[\w-]+)$/);
       // No anchor without a destination: a launch that leaves a page out renders no button for it.
       expect(html, name).not.toMatch(/<a(?![^>]*href=)[^>]*>/);
@@ -60,10 +62,11 @@ describe("launch candidate: homepage and Tickets", () => {
     }
   });
 
-  it("keeps Tickets informational: no sales or payment; only the approved naira prices (portal catalogue, 23 Nov 2026)", async () => {
+  it("sells only through the booking portal (W-1 PR-2, 1 Dec 2026): no payment on the website; only the approved naira prices (portal catalogue, 23 Nov 2026)", async () => {
     const { tickets } = await pages();
     const { TICKET_CATALOGUE_2027, formatNgn, ticketAmounts } = await import("../lib/content/tickets-2027");
-    expect(tickets).toMatch(/not on sale/);
+    expect(tickets).toMatch(/on sale through the official HEBS Lagos booking portal/);
+    expect(tickets).toMatch(/<a[^>]*href="https:\/\/book\.hebslagos\.com\/2027\/tickets"[^>]*>(?:<[^>]+>)*Book Tickets/);
     expect(tickets).not.toMatch(/Buy tickets|Book now|Checkout|Add to cart|Pay now|\$\d|USD/i);
     const approved = TICKET_CATALOGUE_2027.status === "approved" ? TICKET_CATALOGUE_2027.value.flatMap(ticketAmounts).map(formatNgn) : [];
     for (const amount of tickets.match(/₦[\d,]+/g) ?? []) expect(approved, amount).toContain(amount);

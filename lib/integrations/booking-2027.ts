@@ -18,8 +18,8 @@
  * (PRIVATE_TEST.branch); everywhere else, production included, every booking
  * link stays closed and the pages say "Opens soon". The live portal is refused.
  * Production booking links follow the same contract without the test dataset
- * (PRODUCTION_PORTAL below). They stay closed until the 2027 production portal
- * passes acceptance with this website and its origin is approved.
+ * (PRODUCTION_PORTAL below): https://book.hebslagos.com, approved by Lex (owner),
+ * W-1 PR-2 option (b), 1 Dec 2026, and published with the guest portal opening (L-10).
  *
  * Every link also carries base44_data_env=dev, so the copy serves its test
  * dataset (booking open, sandbox payments) rather than its main data.
@@ -121,11 +121,12 @@ export function stagingPortalOrigin(env: Env = runtimeEnv()): string | null {
  * setting cannot open real bookings.
  */
 export const PRODUCTION_PORTAL: Gated<string> = {
-  status: "awaiting-confirmation",
-  // Paths, codes and live-data isolation confirmed by Claude Desktop (18 Nov 2026). The
-  // public domain is proposed but not yet connected or approved, so no origin is set
-  // here and every production link fails closed.
-  note: "2027 production portal domain not yet connected or approved; paths and codes confirmed 18 Nov 2026.",
+  status: "approved",
+  // Paths, codes and live-data isolation confirmed by Claude Desktop (18 Nov 2026). Origin
+  // approved by the owner (W-1 PR-2, option (b), 1 Dec 2026). Published only with the guest
+  // portal opening (launch step L-10).
+  value: "https://book.hebslagos.com",
+  source: "Lex (owner), W-1 PR-2 option (b), 1 Dec 2026",
 };
 
 /**
@@ -154,8 +155,8 @@ export function portalReturnRule(env: Env = runtimeEnv(), p: ProductionPortal = 
   return (env.VERCEL_ENV === "production" ? PUBLIC_RETURN_ORIGIN : PORTAL_RETURN_ORIGIN).source;
 }
 
-/** Hosts a production booking link may point at. Empty until the production portal is accepted. */
-export const PRODUCTION_PORTAL_HOSTS: readonly string[] = [];
+/** Hosts a production booking link may point at (W-1 PR-2, option (b), 1 Dec 2026). */
+export const PRODUCTION_PORTAL_HOSTS: readonly string[] = ["book.hebslagos.com"];
 
 export interface ProductionPortal {
   portal: Gated<string>;

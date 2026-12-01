@@ -20,8 +20,8 @@ describe("2027 ticket catalogue", () => {
     expect(TICKET_CATALOGUE_2027.value.flatMap(ticketAmounts)).not.toContain(560000);
   });
 
-  it("shows naira prices only, never the withdrawn ₦560,000, and no buy link while payment is not approved", () => {
-    expect(TICKET_SALES).toMatchObject({ prices: true, payment: false });
+  it("shows naira prices only, never the withdrawn ₦560,000, and no buy link off the production portal", () => {
+    expect(TICKET_SALES).toMatchObject({ prices: true, payment: true });   // W-1 PR-2, Lex (owner), 1 Dec 2026
     const html = renderToStaticMarkup(createElement(TicketsPage, { environment: "preview" }));
     const text = html.replace(/<[^>]+>/g, "");
     for (const p of ["₦15,000", "₦25,000", "₦75,000", "Early Bird ₦640,000", "Standard ₦960,000"]) expect(text).toContain(p);
