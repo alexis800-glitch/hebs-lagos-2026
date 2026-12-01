@@ -143,13 +143,13 @@ function Experiences() {
         ),
       };
     }
-    // Text-led card: no photograph stands for NJS Beach Resort until NJS supplies one.
+    // Text-led card: no photograph stands for NJS Royale Beach Resort until NJS supplies one.
     if (!it.media) {
       return {
         className: "tl",
         node: (
           <div className="tlp" aria-hidden="true">
-            <span className="k">NJS Beach Resort</span>
+            <span className="k">NJS Royale Beach Resort</span>
             <span className="big">Lagos</span>
             <span className="m">July 23–25, 2027</span>
           </div>
@@ -174,7 +174,7 @@ function Experiences() {
 /**
  * The destination. Compliance audit of 22 Nov 2026 (HEBS management): the 2026
  * summit photographs were taken at the separate 2026 summit venue, so they no
- * longer appear beside NJS Beach Resort. The section is
+ * longer appear beside NJS Royale Beach Resort. The section is
  * text-led, with the verified facts and a link to the resort's own site, until
  * NJS supplies approved photographs of the resort itself.
  */

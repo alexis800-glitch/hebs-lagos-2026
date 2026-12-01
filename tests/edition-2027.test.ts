@@ -50,7 +50,7 @@ describe("HEBS 2027 edition", () => {
 
   it("records the confirmed venue name (D9) and keeps the address unstated", () => {
     expect(VENUE.name.status).toBe("approved");
-    expect(VENUE.name.value).toBe("NJS Beach Resort");
+    expect(VENUE.name.value).toBe("NJS Royale Beach Resort");
     expect(VENUE.address.status).toBe("awaiting-confirmation");
   });
 });

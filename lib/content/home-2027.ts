@@ -22,7 +22,7 @@ export const HOME = {
     accent: "Beyond Beauty.",
     sub: "Three extraordinary days of beauty, education, innovation, competition, networking, and unforgettable luxury resort experiences.",
     when: "July 23–25, 2027",
-    where: "NJS Beach Resort, Lagos, Nigeria",
+    where: "NJS Royale Beach Resort, Lagos, Nigeria",
     live: "HEBS Lagos 2026, the styling floor",
     // The primary button is the site-wide priority-list call to action (PRIORITY_CTA in
     // lib/site/2027.ts): the directive's "Join the 2027 Priority List" only once the list is open.
@@ -75,16 +75,16 @@ export const HOME = {
     label: "The destination",
     title: "Beauty meets",
     accent: "paradise.",
-    body: "NJS Beach Resort, on the Atlantic coast of Lagos, is the official home of HEBS Lagos 2027: three days of the summit together in one destination.",
+    body: "NJS Royale Beach Resort, on the Atlantic coast of Lagos, is the official home of HEBS Lagos 2027: three days of the summit together in one destination.",
     cta: "Explore the destination",
     /** Text-led until NJS supplies approved photographs of the resort (compliance audit, 22 Nov 2026). */
     panel: {
-      kicker: "NJS Beach Resort",
+      kicker: "NJS Royale Beach Resort",
       place: "Lagos",
       placeNote: "On the Atlantic coast",
       facts: [["Dates", "July 23–25, 2027"], ["At the resort", "Education, competitions, exhibitions, networking and celebrations"]],
       link: "Visit njsbeachresort.com",
-      note: "Photographs of NJS Beach Resort are added here once NJS supplies approved images.",
+      note: "Photographs of NJS Royale Beach Resort are added here once NJS supplies approved images.",
     },
     // Photographed scenes only: the NJS concept films and the pre-party photographs are restricted.
     scenes: [
@@ -137,7 +137,7 @@ export const HOME = {
     label: "HEBS Lagos 2027",
     title: "Your next beauty experience",
     accent: "starts here.",
-    when: "July 23–25, 2027  |  NJS Beach Resort, Lagos, Nigeria",
+    when: "July 23–25, 2027  |  NJS Royale Beach Resort, Lagos, Nigeria",
     cta: "Be first to experience HEBS 2027",
   },
 } as const;

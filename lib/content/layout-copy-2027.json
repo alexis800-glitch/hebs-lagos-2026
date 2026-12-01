@@ -248,10 +248,10 @@
    "text": "– Days – Hours – Minutes – Seconds"
   },
   {
-   "key": "layout.home.339b16b76e",
+   "key": "layout.home.40e22db0f7",
    "scope": "home",
    "where": "page",
-   "text": "NJS Beach Resort Lagos July 23–25, 2027"
+   "text": "NJS Royale Beach Resort Lagos July 23–25, 2027"
   },
   {
    "key": "layout.home.f2663c58a2",
@@ -362,10 +362,10 @@
    "text": "Watch HEBS Lagos 2026."
   },
   {
-   "key": "layout.home.af6a231dfe",
+   "key": "layout.home.b162557687",
    "scope": "home",
    "where": "page",
-   "text": "Moments from the HEBS Lagos 2026 summit days at NJS Royale Events Center in Lekki. HEBS Lagos 2027 moves to NJS Beach Resort. Choose a film to play."
+   "text": "Moments from the HEBS Lagos 2026 summit days at NJS Royale Events Center in Lekki. HEBS Lagos 2027 moves to NJS Royale Beach Resort. Choose a film to play."
   },
   {
    "key": "layout.home.5d12bd5355",
@@ -1004,6 +1004,84 @@
    "text": "13 competitions in 7 categories"
   },
   {
+   "key": "layout.competitions.358cf16abb",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Battle of the Fades Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.4b167297fd",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Freestyle Design Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.c14974fbac",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Fast & Flawless Barber Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.357bda1f23",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Fast & Flawless Braiding Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.635279c39b",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Freestyle Braid Art Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.2ed906bfb2",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Traditional Braiding Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.3f7864dbae",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Flawless Frontals Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.ec89e05557",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Bridal Beauty Makeup Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.a344d575f4",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Lash Couture Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.bbf2ca9bf4",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Gilded Heritage Nail Art Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.60f47cb99f",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Roots to Royalty Fashion Runway Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.3809c97558",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Taste of Culture Food Tasting Competition Register for this competition"
+  },
+  {
+   "key": "layout.competitions.9e1b7c73c8",
+   "scope": "competitions",
+   "where": "page",
+   "text": "Loc Retwist & Style Competition Register for this competition"
+  },
+  {
    "key": "layout.competitions.4b128094c9",
    "scope": "competitions",
    "where": "page",
@@ -1542,6 +1620,18 @@
    "scope": "tickets",
    "where": "page",
    "text": "Ticket sales."
+  },
+  {
+   "key": "layout.tickets.9a118dae18",
+   "scope": "tickets",
+   "where": "page",
+   "text": "Book Tickets"
+  },
+  {
+   "key": "layout.tickets.68840773d0",
+   "scope": "tickets",
+   "where": "page",
+   "text": "Find my booking"
   },
   {
    "key": "layout.tickets.760b0716ca",

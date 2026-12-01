@@ -65,7 +65,7 @@ export function ExperiencePage(props: PageProps) {
   const opts = optsOf(props);
   const notes = {
     hero: [COPY_DRAFT],
-    experiences: ["Experience images reserved: five for approved HEBS Lagos event photographs, the destination one for an approved NJS Beach Resort photograph."],
+    experiences: ["Experience images reserved: five for approved HEBS Lagos event photographs, the destination one for an approved NJS Royale Beach Resort photograph."],
     days: ["No 2027 session times are approved; the horizon is one abstract panorama and implies no time of day."],
   };
   return (
@@ -339,7 +339,7 @@ export function CompetitionsPage(props: PageProps) {
                     return (
                       <li key={c.slug} className="text-[17px] leading-snug">
                         {c.name}
-                        {register && <> <a href={register} data-portal="" className="ml-1 text-[14px] underline underline-offset-4">Register</a></>}
+                        {register && <> <a href={register} data-portal="" className="ml-1 text-[14px] underline underline-offset-4">Register for this competition</a></>}
                       </li>
                     );
                   })}
@@ -591,7 +591,7 @@ export function TravelPage(props: PageProps) {
   const t = PAGES.travel;
   const notes = [
     COPY_DRAFT,
-    "Venue name NJS Beach Resort (D9). Address, map point and any resort facility name withheld until NJS confirms them in writing (lib/content/venue-2027.ts). Facilities split into in use / in development (owner, 21 Nov 2026); a dated development-update photo appears only once NJS approves one.",
+    "Venue name NJS Royale Beach Resort (D9). Address, map point and any resort facility name withheld until NJS confirms them in writing (lib/content/venue-2027.ts). Facilities split into in use / in development (owner, 21 Nov 2026); a dated development-update photo appears only once NJS approves one.",
     `No room, package or availability is offered until approved. Photographs needed from the owner: ${TRAVEL_IMAGES_NEEDED.join("; ")}.`,
     "Visitor support contacts pending (D10).",
     "New wording for approval: the heading \"Your HEBS Lagos Experience\" and the line \"Beauty, creativity and connection on the Atlantic coast of Lagos.\"",
@@ -775,7 +775,7 @@ export function TicketsPage(props: PageProps) {
   // Staging: the test copy's booking pages (lib/integrations/booking-2027.ts). Production: closed until ticket sales are approved.
   const buy = bookingLink("tickets") ?? portalLink("tickets", opts.environment);
   const myBooking = bookingLink("booking");
-  const notes = [COPY_DRAFT, "Ticket categories and prices are approved (management decision, 23 Nov 2026: the 2026 portal catalogue). The payment method is not decided; ticket sales and payment collection are not authorised."];
+  const notes = [COPY_DRAFT, "Ticket categories and prices are approved (management decision, 23 Nov 2026: the 2026 portal catalogue). The approved initial payment method is NGN bank transfer (1 Dec 2026); ticket sales open with the guest portal (launch step L-10)."];
   return (
     <Shell page="tickets" opts={opts} notes={props.notes ?? "inline"} groups={[["Tickets & registration", notes]]}>
       {/* Booking links (staging, or the approved production portal) carry the website's own origin back to the portal. */}
@@ -791,7 +791,7 @@ export function TicketsPage(props: PageProps) {
           <div className="space-y-6 lg:col-span-6 lg:col-start-7">
             {buy ? (
               <div className="flex flex-wrap gap-3">
-                <Button href={buy} variant="outline" tone="light" portal={buy === bookingLink("tickets")}>Buy tickets</Button>
+                <Button href={buy} variant="outline" tone="light" portal={buy === bookingLink("tickets")}>Book Tickets</Button>
                 {myBooking && <Button href={myBooking} variant="link" tone="light" portal>Find my booking</Button>}
               </div>
             ) : (

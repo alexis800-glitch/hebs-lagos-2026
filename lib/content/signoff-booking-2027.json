@@ -1,0 +1,22 @@
+{
+ "note": "W-1 PR-2, option (b), 1 Dec 2026 (Lex, owner): the 2027 website links to the production booking portal https://book.hebslagos.com, published with the guest portal opening (launch step L-10). Main ticketing call to action \"Book Tickets\"; each of the 13 competition rows links to that competition's registration as \"Register for this competition\"; \"Find my booking\" is the existing link shown beside \"Book Tickets\" once the portal is connected. The Tickets introduction and prices note are corrected because sales are open and the approved initial payment method is NGN bank transfer. Each approval binds to this exact text.",
+ "texts": {
+  "pages.tickets.intro": "Tickets for HEBS Lagos 2027 are on sale through the official HEBS Lagos booking portal. Prices are below; payment is by bank transfer in naira.",
+  "pages.tickets.pricesNote": "Prices are in naira. Tickets are sold only through the official HEBS Lagos booking portal.",
+  "layout.competitions.2ed906bfb2": "Traditional Braiding Competition Register for this competition",
+  "layout.competitions.357bda1f23": "Fast & Flawless Braiding Competition Register for this competition",
+  "layout.competitions.358cf16abb": "Battle of the Fades Competition Register for this competition",
+  "layout.competitions.3809c97558": "Taste of Culture Food Tasting Competition Register for this competition",
+  "layout.competitions.3f7864dbae": "Flawless Frontals Competition Register for this competition",
+  "layout.competitions.4b167297fd": "Freestyle Design Competition Register for this competition",
+  "layout.competitions.60f47cb99f": "Roots to Royalty Fashion Runway Competition Register for this competition",
+  "layout.competitions.635279c39b": "Freestyle Braid Art Competition Register for this competition",
+  "layout.competitions.9e1b7c73c8": "Loc Retwist & Style Competition Register for this competition",
+  "layout.competitions.a344d575f4": "Lash Couture Competition Register for this competition",
+  "layout.competitions.bbf2ca9bf4": "Gilded Heritage Nail Art Competition Register for this competition",
+  "layout.competitions.c14974fbac": "Fast & Flawless Barber Competition Register for this competition",
+  "layout.competitions.ec89e05557": "Bridal Beauty Makeup Competition Register for this competition",
+  "layout.tickets.68840773d0": "Find my booking",
+  "layout.tickets.9a118dae18": "Book Tickets"
+ }
+}

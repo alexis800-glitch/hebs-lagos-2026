@@ -18,6 +18,8 @@ import LAUNCH_WORDING from "./signoff-launch-2027.json";
 import CORRECTION_WORDING from "./signoff-corrections-2027.json";
 import CONTACT_WORDING from "./signoff-contact-2027.json";
 import TICKETS_WORDING from "./signoff-tickets-2027.json";
+import VENUE_WORDING from "./signoff-venue-2027.json";
+import BOOKING_WORDING from "./signoff-booking-2027.json";
 
 export type SignoffDecisionKind = "approved" | "revision-required" | "pending-decision";
 
@@ -241,6 +243,26 @@ export const SIGNOFF_DECISIONS: readonly SignoffDecision[] = [
     on: "2026-11-23",
     reference: "Final management decision on pricing, 23 Nov 2026: 2027 uses the 2026 Base44 portal catalogue (1-Day Pass ₦15,000, 2-Day Pass ₦25,000, 3-Day ₦75,000, VIP Early Bird ₦640,000 / Standard ₦960,000; entry fees ₦50,000); ₦560,000 withdrawn (docs/launch/2027-launch-record.md)",
     texts: TICKETS_WORDING.texts,
+  },
+  // Venue name, decision V-1 of 29 Nov 2026: the owner set the official name as "NJS Royale Beach Resort",
+  // superseding D9 ("NJS Beach Resort", 11 Nov 2026). Mrs. Shuler's own directive of 28 Oct 2026 already
+  // uses "NJS Royale Beach Resort", as does the resort's website. Only the name changes in each line; the
+  // earlier approvals above stay as the record of what was approved then.
+  {
+    item: "correction:venue-name-2026-11-29",
+    decision: "approved",
+    by: "Lex (owner), decision V-1",
+    on: "2026-11-29",
+    reference: "Owner decision V-1 of 29 Nov 2026 (supersedes D9): official venue name NJS Royale Beach Resort; implemented under the W-1 website venue-alignment package (docs/launch/2027-launch-record.md)",
+    texts: VENUE_WORDING.texts,
+  },
+  {
+    item: "correction:booking-portal-2026-12-01",
+    decision: "approved",
+    by: "Lex (owner), W-1 PR-2 option (b)",
+    on: "2026-12-01",
+    reference: "Owner decision of 1 Dec 2026 (W-1 PR-2, option (b)): production booking portal book.hebslagos.com, \"Book Tickets\", \"Register for this competition\" on each competition, payment NGN bank transfer; published with the guest portal opening, launch step L-10 (docs/launch/2027-launch-record.md)",
+    texts: BOOKING_WORDING.texts,
   },
 ];
 

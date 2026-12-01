@@ -49,7 +49,7 @@ export const LAUNCH_2027: LaunchConfig = {
     reference: "Launch decision and explicit release instruction of 21 Nov 2026: \"PROCEED WITH THE HEBS LAGOS 2027 INFORMATION-ONLY WEBSITE LAUNCH\", all 13 pages (docs/launch/2027-launch-record.md)",
   },
   pages: ["home", "about", "experience", "programme", "education", "competitions", "speakers", "exhibitors", "sponsorship", "tickets", "travel", "gallery", "contact"],
-  /** Launched without, and added when ready: NJS Beach Resort photography, the priority form, the QR code and partner inquiries. */
+  /** Launched without, and added when ready: NJS Royale Beach Resort photography, the priority form, the QR code and partner inquiries. */
   deferred: ["imagery", "priority-form", "qr", "partner-inquiry"],
   toBeAnnounced: ["day-hours", "slot-education", "slot-highlights-2026"],
   origin: {

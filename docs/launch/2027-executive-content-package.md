@@ -28,7 +28,7 @@ In the order a visitor reads it. Reply to each passage with *Approved*, *Changes
 
 Your directive lists these for the announcement. None is ready, and showing them half-finished would mislead visitors, so we recommend launching without them and adding each one when it works:
 
-- **Luxury promotional imagery.** Needs photographs of NJS Beach Resort itself. The approved photographs show the 2026 summit.
+- **Luxury promotional imagery.** Needs photographs of NJS Royale Beach Resort itself. The approved photographs show the 2026 summit.
 - **Working priority registration form.** Needs the sign-up system and its privacy terms agreed (decisions D1 and D13). Until then the site says the list is not open yet.
 - **QR code for immediate access.** Needs a publication date. It will point to hebslagos.com/2027.
 - **Sponsor/exhibitor inquiry option.** Needs the enquiry system and public contact details agreed (decisions D1 and D10).

@@ -260,12 +260,12 @@ describe("Event structured data", () => {
     expect(prod.startDate).toBe(EDITION_DAYS[0].isoDate);
     expect(prod.endDate).toBe("2027-07-25");
     // The venue name is confirmed (D9); its street address is not, so none is stated.
-    expect(prod).toHaveProperty("location.name", "NJS Beach Resort");
+    expect(prod).toHaveProperty("location.name", "NJS Royale Beach Resort");
     expect(JSON.stringify(prod)).not.toMatch(/streetAddress/);
     expect(prod).not.toHaveProperty("description");
     for (const key of ["offers", "performer", "doorTime", "price"]) expect(prod, key).not.toHaveProperty(key);
     const preview = eventJsonLd("preview");
-    expect(preview).toHaveProperty("location.name", "NJS Beach Resort");
+    expect(preview).toHaveProperty("location.name", "NJS Royale Beach Resort");
   });
 });
 

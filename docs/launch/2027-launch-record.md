@@ -81,3 +81,30 @@ The final management decision on pricing: 2027 uses the same amounts as HEBS Lag
 - **Unchanged:** sales, payment, registration and the HEBS 2026 pages.
 
 Not deployed. Production changes need separate authorisation.
+
+## Venue name, decision V-1, 29 Nov 2026 (branch website/2027-venue-v1)
+
+Lex (owner), decision V-1 of 29 Nov 2026: the official venue name for HEBS Lagos 2027 is **NJS Royale Beach Resort**. It supersedes decision D9 ("NJS Beach Resort", 11 Nov 2026). Mrs. Shuler's own directive of 28 Oct 2026 already uses "NJS Royale Beach Resort", as does the resort's website, njsbeachresort.com.
+- **Source of truth:** `VENUE.name` in `lib/editions/2027.ts`, source "Lex (owner), decision V-1, 29 Nov 2026 (supersedes D9)".
+- **What changes:** only the name, in every 2027 line that states it: the hero and closing lines, the destination section, the Experience, Exhibitors, Travel and About pages, the film note, page descriptions, and the Event JSON-LD `location.name`.
+- **Wording:** recorded as decision `correction:venue-name-2026-11-29` (`lib/content/signoff-venue-2027.json`, 16 lines). Each line is the earlier approved wording with only the name changed. The earlier approvals stay as the record of what was approved then.
+- **Unchanged:** the njsbeachresort.com link and its label, the 2026 venue names in the 2026 photo and film captions, and every HEBS 2026 page.
+- **Earlier records:** "NJS Beach Resort" in older entries of this record and in other design notes is the name as it stood at the time.
+
+Not deployed. Production changes need separate authorisation (W1-B).
+
+## Booking portal and "Book Tickets", W-1 PR-2 option (b), 1 Dec 2026 (branch website/2027-book-tickets-v1)
+
+Lex (owner), 1 Dec 2026 (W-1 PR-2, option (b)): the 2027 website links to the production booking portal **https://book.hebslagos.com**. This branch is published only with the guest portal opening, launch step L-10, so the website never offers booking while the portal is closed. It depends on PR #21 (venue name).
+- **Portal:** `PRODUCTION_PORTAL` approved with value `https://book.hebslagos.com`, source "Lex (owner), W-1 PR-2 option (b), 1 Dec 2026"; `PRODUCTION_PORTAL_HOSTS` = `book.hebslagos.com` (`lib/integrations/booking-2027.ts`).
+  - Links: `/2027/tickets`, `/2027/booking` and `/2027/compete?category=<contract code>` for each competition.
+  - No test dataset, sandbox or preview token is ever added.
+- **Payment:** `TICKET_SALES.payment` = true. The approved initial payment method is NGN bank transfer on the booking portal (`lib/integrations/registration-2027.ts`).
+- **Wording:** recorded as decision `correction:booking-portal-2026-12-01` (`lib/content/signoff-booking-2027.json`, 17 lines):
+  - "Book Tickets" (main ticketing call to action) and "Find my booking" (the existing link beside it);
+  - "Register for this competition" on each of the 13 competition rows;
+  - the Tickets introduction and prices note, corrected because sales are open and the payment method is approved.
+- **Unchanged:** prices, the 13 competitions and their codes, every HEBS 2026 page, and the older `PORTAL_2027.tickets` route (closed).
+- **Accepted:** the shorter /2027/experience page description from PR #21 (Lex, 1 Dec 2026).
+
+Not merged or deployed. Merge only in launch step L-10, after the guest portal is open.

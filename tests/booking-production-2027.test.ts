@@ -25,12 +25,16 @@ const LAUNCH_PR = { VERCEL_ENV: "preview", VERCEL_GIT_COMMIT_REF: "website/2027-
 const contract = { codes: COMPETITION_CODES, param: COMPETITION_CODE_PARAM };
 const link = (j: "tickets" | "compete" | "booking", slug: string | undefined, env: Record<string, string>, p = OPEN) => bookingLink(j, slug, env, contract, p);
 
-describe("as shipped", () => {
-  it("is closed: no approved production portal and no listed host", () => {
-    expect(PRODUCTION_PORTAL.status).not.toBe("approved");
-    expect(PRODUCTION_PORTAL_HOSTS).toHaveLength(0);
-    for (const j of ["tickets", "booking"] as const) expect(bookingLink(j, undefined, PROD)).toBeNull();
-    for (const slug of Object.keys(COMPETITION_CODES)) expect(bookingLink("compete", slug, PROD)).toBeNull();
+describe("as shipped (W-1 PR-2, option (b), Lex (owner), 1 Dec 2026)", () => {
+  it("links production to book.hebslagos.com only: tickets, booking and each competition by its contract code", () => {
+    expect(PRODUCTION_PORTAL.status).toBe("approved");
+    expect(PRODUCTION_PORTAL_HOSTS).toEqual(["book.hebslagos.com"]);
+    expect(bookingLink("tickets", undefined, PROD)).toBe("https://book.hebslagos.com/2027/tickets");
+    expect(bookingLink("booking", undefined, PROD)).toBe("https://book.hebslagos.com/2027/booking");
+    for (const [slug, code] of Object.entries(COMPETITION_CODES)) expect(bookingLink("compete", slug, PROD)).toBe(`https://book.hebslagos.com/2027/compete?category=${code}`);
+    // Never on development or the client design preview.
+    expect(bookingLink("tickets", undefined, { VERCEL_ENV: "development" })).toBeNull();
+    expect(bookingLink("tickets", undefined, { VERCEL_ENV: "preview", HEBS_CLIENT_PREVIEW: "on" })).toBeNull();
   });
 });
 
@@ -143,10 +147,9 @@ describe("contract confirmed by Claude Desktop, 18 Nov 2026 (domain and payment 
     }
   });
 
-  it("keeps the production origin empty and failing closed until the domain is connected and approved", () => {
-    expect(PRODUCTION_PORTAL.status).toBe("awaiting-confirmation");
-    expect("value" in PRODUCTION_PORTAL).toBe(false);
-    expect(portalReturnRule(PROD)).toBeUndefined();
+  it("sets the production origin only as the approved book.hebslagos.com, in a reviewed commit", () => {
+    expect(PRODUCTION_PORTAL).toMatchObject({ status: "approved", value: "https://book.hebslagos.com", source: "Lex (owner), W-1 PR-2 option (b), 1 Dec 2026" });
+    expect(portalReturnRule(PROD)).toBe(PUBLIC_RETURN_ORIGIN.source);
     const src = readFileSync(join(__dirname, "../lib/integrations/booking-2027.ts"), "utf8");
     expect(src).not.toMatch(/tickets\.hebslagos\.com/);
     expect(src).not.toMatch(/[0-9a-f]{24}/); // no Base44 app id in the public repository

@@ -87,7 +87,7 @@ describe("preferred homepage: copy", () => {
 
   it("uses resort, poolside and terrace language rather than beach wording", () => {
     expect(text).not.toMatch(/beachfront|by the sea|Evenings on the Atlantic/i);
-    expect(text).toContain("NJS Beach Resort");
+    expect(text).toContain("NJS Royale Beach Resort");
   });
 
   it("takes its counts from the competition programme", () => {

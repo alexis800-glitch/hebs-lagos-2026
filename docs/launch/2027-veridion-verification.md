@@ -3,13 +3,13 @@
 Routine wording (category A) on the homepage, the Tickets page and the shared navigation and footer, checked against its source.
 Each block below is approved in signoff-decisions-2027.ts in exactly this wording. A line that changes later returns for verification.
 
-## Home: routine wording (109 items, reference d094d8b8)
+## Home: routine wording (109 items, reference 4b4af3e8)
 
 | Wording | Where | Evidence |
 |---|---|---|
 | HEBS Lagos 2027 | Hero | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | July 23–25, 2027 | Hero | Dates and days: owner directive sections 2 and 4C (CAMPAIGN, EDITION_DAYS in lib/editions/2027.ts). |
-| NJS Beach Resort, Lagos, Nigeria | Hero | Venue name: decision D9 (VENUE.name, lib/editions/2027.ts); dates: owner directive (CAMPAIGN.datesDisplay). |
+| NJS Royale Beach Resort, Lagos, Nigeria | Hero | Venue name: decision V-1, 29 Nov 2026, superseding D9 (VENUE.name, lib/editions/2027.ts); dates: owner directive (CAMPAIGN.datesDisplay). |
 | HEBS Lagos 2026, the styling floor | Hero | Matches the media register record of what was photographed, where and when (lib/assets/home-2027-review.ts). |
 | Explore the experience | Hero | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | Become a sponsor | Hero | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
@@ -56,11 +56,11 @@ Each block below is approved in signoff-decisions-2027.ts in exactly this wordin
 | Exhibit at HEBS | Sponsors and exhibitors | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | The 2026 hall | Sponsors and exhibitors | Matches the media register record of what was photographed, where and when (lib/assets/home-2027-review.ts). |
 | HEBS Lagos 2027 | Closing call to action | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
-| July 23–25, 2027  \|  NJS Beach Resort, Lagos, Nigeria | Closing call to action | Venue name: decision D9 (VENUE.name, lib/editions/2027.ts); dates: owner directive (CAMPAIGN.datesDisplay). |
+| July 23–25, 2027  \|  NJS Royale Beach Resort, Lagos, Nigeria | Closing call to action | Venue name: decision V-1, 29 Nov 2026, superseding D9 (VENUE.name, lib/editions/2027.ts); dates: owner directive (CAMPAIGN.datesDisplay). |
 | HEBS Lagos 2027 \| Hair Education Beauty Summit | Hero | Matches the media register record of what was photographed, where and when (lib/assets/home-2027-review.ts). |
 | HEBS Lagos 2026, the styling floor Watch | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | – Days – Hours – Minutes – Seconds | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
-| NJS Beach Resort Lagos July 23–25, 2027 | Page layout | Venue name: decision D9 (VENUE.name, lib/editions/2027.ts); dates: owner directive (CAMPAIGN.datesDisplay). |
+| NJS Royale Beach Resort Lagos July 23–25, 2027 | Page layout | Venue name: decision V-1, 29 Nov 2026, superseding D9 (VENUE.name, lib/editions/2027.ts); dates: owner directive (CAMPAIGN.datesDisplay). |
 | Lagos On the Atlantic coast | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | Barbering Braiding Hair Installation & Styling Beauty Fashion Culinary & Culture Loc/Styling Barbering Braiding Hair Installation & Styling Beauty Fashion Culinary & Culture Loc/Styling | Page layout | lib/competitions.ts (13 competitions in 7 categories) and the directive: categories and prize values unchanged from 2026. |
 | Where the industry learns. | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
@@ -117,16 +117,17 @@ Each block below is approved in signoff-decisions-2027.ts in exactly this wordin
 | Closing film of the 2026 styling floor | Image descriptions and labels | An accessible label: says what the control or region does. |
 | Play the closing film | Image descriptions and labels | An accessible label: says what the control or region does. |
 
-## Tickets & registration: routine wording (14 items, reference 81484369)
+## Tickets & registration: routine wording (15 items, reference db4f93a3)
 
 | Wording | Where | Evidence |
 |---|---|---|
 | Tickets & registration | Page title | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
-| Tickets for HEBS Lagos 2027 are not on sale yet. Ticket categories and prices are below; registration opens once payment is ready. | Introduction | True as long as forms, ticket sales and portal links are closed (FORMS_OPEN, TICKET_SALES, PORTAL_2027), which the tests check. |
 | Ticket sales are not open. No payment is taken through this website until ticket sales are officially opened. | Ticket status | True as long as forms, ticket sales and portal links are closed (FORMS_OPEN, TICKET_SALES, PORTAL_2027), which the tests check. |
 | Ticket categories and prices are published here once approved. | Categories | True as long as forms, ticket sales and portal links are closed (FORMS_OPEN, TICKET_SALES, PORTAL_2027), which the tests check. |
 | July 2027 | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | Ticket sales. | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
+| Book Tickets | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
+| Find my booking | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | Ticket categories. | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | 1 - Day Pass ₦15,000 | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |
 | 2 - Day Pass ₦25,000 | Page layout | A label or heading that names its section or the page it leads to (site map, lib/site/2027.ts). |

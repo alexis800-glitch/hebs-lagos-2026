@@ -56,7 +56,10 @@ describe("Travel: venue location and facilities (owner decisions, 21 Nov 2026)",
     for (const env of ["development", "preview"] as const) {
       const html = render(env);
       expect(html).not.toMatch(/Mosere|Akete|Kogo|google\.com\/maps|maps\.apple\.com/);
-      expect(html).not.toMatch(/NJS Royale|conference cent(er|re)|Richland/i);
+      // Decision V-1 (29 Nov 2026): the 2027 venue is "NJS Royale Beach Resort". Every other "NJS Royale" name
+      // (the 2026 Events Center, the unverified Event & Conference Center) stays off the Travel page.
+      expect(html).not.toMatch(/NJS Royale(?! Beach Resort)|conference cent(er|re)|Richland/i);
+      expect(html).toContain("NJS Royale Beach Resort");
     }
   });
 
@@ -94,7 +97,7 @@ describe("HEBS Lagos 2026 recap film (owner permission, 21 Nov 2026)", () => {
     expect(film?.meta).not.toMatch(/Beach Resort/);
     const a = findReviewAsset("recap-2026-wide");
     expect(a?.published).toBe(true);
-    expect(a?.location).toMatch(/not NJS Beach Resort/);
+    expect(a?.location).toMatch(/not NJS Royale Beach Resort/);
     expect(render("development")).not.toContain("recap-2026");
   });
 });

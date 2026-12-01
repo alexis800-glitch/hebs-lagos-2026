@@ -37,15 +37,17 @@ export const CAMPAIGN = {
 } as const;
 
 /**
- * Venue. The directive named NJS Royale Beach Resort; the owner confirmed the
- * official name as NJS Beach Resort (decision D9, 11 Nov 2026). The street
- * address is not confirmed yet, so it is not stated.
+ * Venue. The official name is NJS Royale Beach Resort: Lex (owner), decision V-1,
+ * 29 Nov 2026, which supersedes decision D9 (11 Nov 2026, "NJS Beach Resort").
+ * Mrs. Shuler's own directive of 28 Oct 2026 already uses "NJS Royale Beach
+ * Resort", as does the resort's website (njsbeachresort.com). The street address
+ * is not confirmed yet, so it is not stated.
  */
 export const VENUE = {
   name: {
     status: "approved",
-    value: "NJS Beach Resort",
-    source: "Mrs. Shuler, decision D9, 11 Nov 2026",
+    value: "NJS Royale Beach Resort",
+    source: "Lex (owner), decision V-1, 29 Nov 2026 (supersedes D9)",
   } satisfies Gated<string>,
   locality: "Lagos, Nigeria",
   address: {

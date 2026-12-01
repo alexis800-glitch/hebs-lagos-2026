@@ -1,8 +1,9 @@
 /**
- * NJS Beach Resort for HEBS Lagos 2027: what the Travel page may say about the
+ * NJS Royale Beach Resort for HEBS Lagos 2027: what the Travel page may say about the
  * venue's location and facilities. Owner decisions of 21 Nov 2026:
  *
- * - "NJS Beach Resort" stays the public venue name (lib/editions/2027.ts, VENUE).
+ * - The public venue name is set in lib/editions/2027.ts (VENUE): "NJS Royale Beach
+ *   Resort", decision V-1 of 29 Nov 2026 (Lex, owner), which superseded D9.
  * - "NJS Royale Event & Conference Center" may name the specific facility only
  *   after its official naming is verified.
  * - Completed facilities and development plans are kept clearly apart. Guest rooms
@@ -41,7 +42,7 @@ export const VENUE_LOCATION: { address: Gated<string>; map: Gated<MapPoint> } = 
  * held at NJS Royale Events Center, Richland Garden Estate, Lekki-Epe Expressway
  * (origin/master app/layout.tsx and app/page.tsx), a separate NJS venue, and the
  * "NJS Royale Event & Conference Center" stage backdrop in the 2026 films belongs
- * to that venue. Whether NJS Beach Resort has its own named conference facility for
+ * to that venue. Whether NJS Royale Beach Resort has its own named conference facility for
  * 2027 is unconfirmed, so no facility name is stated.
  */
 export const CONFERENCE_CENTRE_NAME: Gated<string> = {
@@ -67,7 +68,7 @@ export const VENUE_FACILITIES: readonly VenueFacility[] = [
     id: "terrace",
     state: "in-use",
     label: "Event terrace",
-    evidence: "Hosted the HEBS Lagos 2026 Welcome Pre-Party on Oct 23, 2026 (VMM Pre Party 2 footage at NJS Beach Resort; terrace signage visible).",
+    evidence: "Hosted the HEBS Lagos 2026 Welcome Pre-Party on Oct 23, 2026 (VMM Pre Party 2 footage at NJS Royale Beach Resort; terrace signage visible).",
   },
   {
     id: "guest-rooms",
@@ -103,7 +104,7 @@ export function mapLinks(environment: DeployEnvironment, map: Gated<MapPoint> = 
   const q = `${lat.toFixed(6)},${lng.toFixed(6)}`;
   return {
     google: `https://www.google.com/maps/search/?api=1&query=${q}`,
-    apple: `https://maps.apple.com/?ll=${q}&q=${encodeURIComponent("NJS Beach Resort")}`,
+    apple: `https://maps.apple.com/?ll=${q}&q=${encodeURIComponent("NJS Royale Beach Resort")}`,
   };
 }
 

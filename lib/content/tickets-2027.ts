@@ -9,12 +9,13 @@
  * 2026 website) is withdrawn: the portal sold VIP at ₦640,000 Early Bird and
  * ₦960,000 Standard.
  *
- * Prices are shown in naira only. The 2027 payment method is NOT decided
- * (TICKET_SALES.payment = false): no ticket is sold and no payment is taken. What
- * each pass includes, and the Early Bird dates, are not shown until confirmed.
+ * Prices are shown in naira only. The approved initial payment method is NGN bank
+ * transfer on the 2027 booking portal (TICKET_SALES.payment, Lex (owner), W-1 PR-2,
+ * 1 Dec 2026). What each pass includes, and the Early Bird dates, are not shown
+ * until confirmed.
  *
- * Showing prices does not open sales: "Buy tickets" also needs an approved, working
- * payment method (TICKET_SALES.payment) and the production portal.
+ * Showing prices does not open sales by itself: "Book Tickets" also needs the
+ * approved payment method (TICKET_SALES.payment) and the production portal.
  */
 import type { Gated } from "../publication";
 
